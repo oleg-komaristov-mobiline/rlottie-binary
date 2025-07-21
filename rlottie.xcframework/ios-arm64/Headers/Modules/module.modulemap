@@ -1,0 +1,4 @@
+module rlottie {
+	header "../rlottie.h"
+	export *
+}
